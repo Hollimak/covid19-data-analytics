@@ -1,0 +1,20 @@
+
+#Dados locais do Power BI
+powerbi/*.csv
+
+# Credenciais
+
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+#Arquivos locais do VS Code
+.vscode/
+
+#Arquivos temporários
+*.tmp
+*.log
+Thumbs.db
+.DS_Store
